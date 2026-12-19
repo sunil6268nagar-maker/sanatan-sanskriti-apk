@@ -3,171 +3,265 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sanatan Sanskriti - Official APK Download</title>
+    <title>सनातन संस्कृति (Sanatan Sanskriti) - Official APK Download</title>
     <style>
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
         body {
-            background: linear-gradient(135deg, #d35400 0%, #f39c12 100%);
+            background: linear-gradient(135deg, #1a0b2e 0%, #3d122d 50%, #241338 100%);
+            color: #fff8ec;
             min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
             padding: 20px;
-            color: #333;
-        }
-        .card {
-            background: #ffffff;
-            width: 100%;
-            max-width: 420px;
-            border-radius: 22px;
-            padding: 32px 25px;
-            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
-            text-align: center;
-            border-top: 6px solid #e67e22;
-        }
-        .app-icon {
-            width: 92px;
-            height: 92px;
-            background: linear-gradient(135deg, #ff6b00, #ff9900);
-            color: #fff;
-            border-radius: 24px;
             display: flex;
             justify-content: center;
             align-items: center;
+        }
+        .container {
+            max-width: 720px;
+            width: 100%;
+            background: rgba(255, 248, 236, 0.06);
+            backdrop-filter: blur(12px);
+            border: 1.5px solid rgba(255, 181, 46, 0.45);
+            border-radius: 24px;
+            padding: 32px 24px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+            text-align: center;
+        }
+        .mantra {
+            color: #ffb52e;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+        .om-badge {
+            width: 82px;
+            height: 82px;
+            margin: 0 auto 14px;
+            background: linear-gradient(135deg, #ffb52e, #d96b00);
+            border-radius: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             font-size: 46px;
-            margin: 0 auto 16px;
-            box-shadow: 0 10px 20px rgba(230, 126, 34, 0.35);
+            color: #241338;
+            font-weight: 900;
+            box-shadow: 0 10px 25px rgba(255, 181, 46, 0.4);
         }
         h1 {
-            font-size: 25px;
-            color: #1a1a1a;
-            margin-bottom: 4px;
-            font-weight: 700;
-        }
-        .subtitle {
-            font-size: 15px;
-            color: #d35400;
-            font-weight: 600;
+            font-size: 30px;
+            color: #ffb52e;
+            font-weight: 900;
             margin-bottom: 6px;
         }
-        .developer {
-            font-size: 13px;
-            color: #777;
+        .subtitle {
+            color: #ffe4b5;
+            font-size: 15px;
             margin-bottom: 20px;
         }
-        .info-grid {
+        .badges {
             display: flex;
-            justify-content: space-around;
-            background: #fff8f0;
-            border: 1px solid #fde3c8;
-            padding: 12px;
-            border-radius: 12px;
-            margin-bottom: 20px;
-        }
-        .info-item span {
-            display: block;
-            font-size: 12px;
-            color: #888;
-        }
-        .info-item strong {
-            font-size: 14px;
-            color: #222;
-        }
-        .description {
-            font-size: 14px;
-            color: #444;
-            line-height: 1.6;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
             margin-bottom: 24px;
-            text-align: center;
+        }
+        .badge {
+            background: rgba(255, 181, 46, 0.16);
+            border: 1px solid #ffb52e;
+            color: #fff;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
         }
         .download-btn {
-            display: block;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
             width: 100%;
-            background: linear-gradient(135deg, #e65100 0%, #f57c00 100%);
-            color: white;
+            max-width: 360px;
+            padding: 16px 28px;
+            background: linear-gradient(135deg, #ff9900, #d95300);
+            color: #ffffff;
             text-decoration: none;
-            padding: 16px;
-            border-radius: 14px;
             font-size: 18px;
-            font-weight: bold;
-            box-shadow: 0 8px 20px rgba(230, 81, 0, 0.35);
+            font-weight: 800;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(255, 123, 0, 0.45);
             transition: transform 0.2s, box-shadow 0.2s;
+            margin-bottom: 12px;
         }
         .download-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 24px rgba(230, 81, 0, 0.45);
+            box-shadow: 0 14px 30px rgba(255, 123, 0, 0.65);
         }
-        .guide {
-            margin-top: 24px;
+        .safe-note {
+            font-size: 12px;
+            color: #9be8a8;
+            margin-bottom: 26px;
+        }
+        .section-title {
             text-align: left;
-            background: #fdf6ec;
-            border-left: 4px solid #e67e22;
-            padding: 13px 15px;
-            border-radius: 8px;
-            font-size: 13px;
-            color: #555;
+            color: #ffb52e;
+            font-size: 17px;
+            font-weight: 800;
+            margin: 22px 0 12px;
+            border-left: 4px solid #ffb52e;
+            padding-left: 10px;
         }
-        .guide strong {
-            color: #d35400;
-            display: block;
-            margin-bottom: 6px;
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            text-align: left;
+        }
+        .feature-card {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 181, 46, 0.25);
+            border-radius: 14px;
+            padding: 14px;
+        }
+        .feature-card h3 {
+            color: #ffb52e;
             font-size: 14px;
+            margin-bottom: 4px;
         }
-        .guide ol {
+        .feature-card p {
+            color: #f0e6d2;
+            font-size: 12.5px;
+            line-height: 1.5;
+        }
+        .new-tag {
+            background: #1e8e3e;
+            color: #fff;
+            font-size: 10px;
+            padding: 2px 6px;
+            border-radius: 6px;
+            margin-left: 6px;
+            vertical-align: middle;
+        }
+        .install-steps {
+            text-align: left;
+            background: rgba(0, 0, 0, 0.25);
+            border-radius: 14px;
+            padding: 16px 20px;
+            margin-top: 10px;
+        }
+        .install-steps ol {
             padding-left: 18px;
+            font-size: 13px;
+            color: #f5e6c8;
+            line-height: 1.9;
         }
-        .guide li {
-            margin-bottom: 5px;
-            line-height: 1.4;
+        .creator-box {
+            margin-top: 26px;
+            padding: 18px;
+            background: linear-gradient(135deg, rgba(255, 181, 46, 0.14), rgba(92, 22, 46, 0.5));
+            border: 1px solid rgba(255, 181, 46, 0.45);
+            border-radius: 16px;
+        }
+        .creator-box .label {
+            font-size: 12px;
+            color: #ffe0a0;
+            margin-bottom: 4px;
+        }
+        .creator-box .name {
+            font-size: 19px;
+            font-weight: 900;
+            color: #ffb52e;
+        }
+        .contact-row {
+            margin-top: 10px;
+            font-size: 13px;
+            color: #fff;
+        }
+        .contact-row a {
+            color: #ffb52e;
+            text-decoration: none;
+            font-weight: 700;
+        }
+        footer {
+            margin-top: 20px;
+            font-size: 11px;
+            color: #cbb89d;
         }
     </style>
 </head>
 <body>
+    <div class="container">
+        <div class="mantra">॥ श्री गणेशाय नमः ॥</div>
+        <div class="om-badge">ॐ</div>
+        <h1>सनातन संस्कृति</h1>
+        <p class="subtitle">उज्जैन पंचांग, लाइव कथा, धर्म मंच एवं धार्मिक यात्रा बुकिंग ऐप</p>
 
-    <div class="card">
-        <div class="app-icon">🕉️</div>
+        <div class="badges">
+            <span class="badge">📱 Android APK</span>
+            <span class="badge">🚀 Latest Version v2.0</span>
+            <span class="badge">🆓 100% Free</span>
+            <span class="badge">📍 उज्जैन मानक समय</span>
+        </div>
 
-        <h1>Sanatan Sanskriti</h1>
-        <div class="subtitle">सनातन संस्कृति</div>
-        <p class="developer">Developed by Sonu Naagar</p>
+        <a class="download-btn" href="https://github.com/sunil6268nagar-maker/sanatan-sanskriti-apk/releases/download/v1.0/app-release.apk">
+            ⬇ Download APK (अभी डाउनलोड करें)
+        </a>
+        <div class="safe-note">✔ सुरक्षित • सीधा डाउनलोड • बिना किसी अतिरिक्त शुल्क के</div>
 
-        <div class="info-grid">
-            <div class="info-item">
-                <span>Version</span>
-                <strong>v1.0</strong>
+        <div class="section-title">✨ ऐप की प्रमुख विशेषताएँ</div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🛕 धार्मिक यात्रा बुकिंग <span class="new-tag">NEW</span></h3>
+                <p>आगामी तीर्थ यात्राओं की तारीख, किराया, बस सुविधा, दर्शनीय स्थल और सीधी कॉल/WhatsApp बुकिंग।</p>
             </div>
-            <div class="info-item">
-                <span>Platform</span>
-                <strong>Android</strong>
+            <div class="feature-card">
+                <h3>📅 संपूर्ण उज्जैन पंचांग</h3>
+                <p>तिथि, नक्षत्र, योग, करण, लग्न, पंचक, सूर्योदय-सूर्यास्त, राहुकाल और 2099 तक का हिंदू कैलेंडर।</p>
             </div>
-            <div class="info-item">
-                <span>License</span>
-                <strong>Free</strong>
+            <div class="feature-card">
+                <h3>📺 लाइव श्रीमद्भागवत कथा</h3>
+                <p>ऐप के अंदर ही सीधी लाइव कथा, पुरानी कथाओं का संग्रह और भजन कीर्तन सुनने की सुविधा।</p>
+            </div>
+            <div class="feature-card">
+                <h3>⏰ आज का चौघड़िया</h3>
+                <p>दिन और रात का सटीक चौघड़िया तथा अभी चल रहे शुभ-अशुभ मुहूर्त की तुरंत जानकारी।</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔮 राशिफल व कुंडली मिलान</h3>
+                <p>12 राशियों का विस्तृत राशिफल एवं वर-वधू का 36 गुण अष्टकूट वैदिक कुंडली मिलान।</p>
+            </div>
+            <div class="feature-card">
+                <h3>🤖 AI पंचांग चैट</h3>
+                <p>आज के मुहूर्त, पंचक, एकादशी फलाहार व पूजा नियम के लिए AI और आचार्य जी से सीधे प्रश्न पूछें।</p>
             </div>
         </div>
 
-        <p class="description">
-            भारतीय संस्कृति, धर्म, परंपरा और आध्यात्मिक ज्ञान से जुड़ने के लिए <b>Sanatan Sanskriti</b> ऐप डाउनलोड करें। सरल और उपयोग में आसान इंटरफ़ेस के साथ।
-        </p>
-
-        <a href="https://github.com/sunil6268nagar-maker/sanatan-sanskriti-apk/releases/download/v1.0/app-release.apk" class="download-btn">
-            ⬇ Download APK
-        </a>
-
-        <div class="guide">
-            <strong>ऐप इंस्टॉल कैसे करें?</strong>
+        <div class="section-title">📲 मोबाइल में इंस्टॉल कैसे करें?</div>
+        <div class="install-steps">
             <ol>
-                <li>ऊपर दिए गए <b>Download APK</b> बटन पर क्लिक करें।</li>
-                <li>फ़ाइल डाउनलोड होने के बाद नोटिफिकेशन या डाउनलोड फ़ोल्डर में जाकर उस पर क्लिक करें।</li>
-                <li>अगर <b>"Install from Unknown Sources"</b> की परमिशन मांगे, तो <b>Allow</b> करें और <b>Install</b> दबाएं।</li>
+                <li>ऊपर दिए गए <strong>Download APK</strong> बटन पर क्लिक करें।</li>
+                <li>डाउनलोड पूरा होने पर <strong>app-release.apk</strong> फाइल को खोलें।</li>
+                <li>यदि अनुमति मांगे तो <strong>Install from Unknown Sources</strong> को Allow करें।</li>
+                <li><strong>Install</strong> दबाएं और सनातन संस्कृति ऐप का आनंद लें।</li>
             </ol>
         </div>
-    </div>
 
+        <div class="creator-box">
+            <div class="label">This APK Created By</div>
+            <div class="name">Sonu Nagar (Sunil Nagar)</div>
+            <div class="contact-row">
+                📞 संपर्क / लाइव प्रसारण: <a href="tel:6268165249">6268165249</a> &nbsp;|&nbsp;
+                📸 Instagram: <a href="https://www.instagram.com/sanatan_sanskriti009/" target="_blank">@sanatan_sanskriti009</a>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 Sanatan Sanskriti App • उज्जैन, मध्य प्रदेश
+        </footer>
+    </div>
 </body>
 </html>
